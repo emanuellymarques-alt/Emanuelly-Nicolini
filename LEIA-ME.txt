@@ -1,0 +1,25 @@
+EMANUELLY NICOLINI | NAIL DESIGN
+
+COMO ABRIR O SITE
+1. Extraia o arquivo ZIP para uma pasta do computador.
+2. Abra o Visual Studio Code.
+3. Clique em Arquivo > Abrir Pasta e selecione a pasta emanuelly-nail-site.
+4. Abra o arquivo index.html. Para visualizar com atualização automática, instale a extensão Live Server e clique em Go Live.
+
+ARQUIVOS
+- index.html: conteúdo e estrutura do site.
+- style.css: cores, fontes, espaçamentos e layout responsivo.
+- script.js: pequenas funções do site.
+- assets/: logos enviadas.
+
+ALTERAR WHATSAPP
+No index.html, procure por 5514998061109 e substitua pelo número desejado com código do país + DDD + número, sem espaços, parênteses ou traços.
+
+ALTERAR PREÇOS
+Os preços estão no index.html, dentro dos cards de cada serviço. Os valores de esmaltação em gel, manicure normal e pedicure estão como “Consulte o valor” porque ainda não foram informados.
+
+FOTOS DOS SERVIÇOS
+Os blocos coloridos são espaços provisórios. Quando tiver fotos próprias, podemos substituir cada bloco por uma imagem real dos seus trabalhos.
+
+PUBLICAR
+O site ainda está apenas no seu computador. Para gerar um link público para a bio do Instagram, publique a pasta em um serviço de hospedagem estática, como Netlify ou GitHub Pages. Não compartilhe o link local do Live Server: ele só funciona no seu computador.
